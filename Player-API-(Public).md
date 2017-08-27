@@ -31,12 +31,12 @@ What volume should the player start at.
 
 #### `Social=string` (Default: `none`)
 | Network Name | Technical Name | Link                            | Full Request    | Example Request                 |
-|--------------|----------------|-------------------------------|-----------------|---------------------------------|
-| Facebook     | `Facebook`     | https://facebook.com/Link     | `Facebook:Link` | `Facebook:ChillDnbRadio`        |
-| Twitter      | `Twitter`      | https://twitter.com/Link      | `Twitter:Link`  | `Twitter:ChillDnbRadio`         |
-| TuneIn       | `Tunein`       | https://tunein.com/radio/Link | `TuneIn:Link`   | `Tunein:Just-Chill-DnB-s282744` |
-| Website      | `Website`      | Link                          | `Website:Link`  | `Website:chilldnb.com`        |
-| Email        | `Email`        | Link                          | `Email:Link`    | `Email:mail@chilldnb.com`       |
+|--------------|----------------|---------------------------------|-----------------|---------------------------------|
+| Facebook     | `Facebook`     | `https://facebook.com/Link`     | `Facebook:Link` | `Facebook:ChillDnbRadio`        |
+| Twitter      | `Twitter`      | `https://twitter.com/Link`      | `Twitter:Link`  | `Twitter:ChillDnbRadio`         |
+| TuneIn       | `Tunein`       | `https://tunein.com/radio/Link` | `TuneIn:Link`   | `Tunein:Just-Chill-DnB-s282744` |
+| Website      | `Website`      | `Link` (Without http/https)     | `Website:Link`  | `Website:chilldnb.com`        |
+| Email        | `Email`        | `Link`                          | `Email:Link`    | `Email:mail@chilldnb.com`       |
 
 Full request example: `Facebook:ChillDnbRadio|Twitter:ChillDnbRadio|Tunein:Just-Chill-DnB-s282744|Website:chilldnb.com|Email:mail@chilldnb.com`
 
