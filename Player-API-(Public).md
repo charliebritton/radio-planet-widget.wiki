@@ -26,7 +26,7 @@ The player currently supports 4 color schemes as listed below.
 * `5` - Green (White Text on Green Background)
 * `6` - Blue (White Text on Blue Background)
 
-#### `AutoPlay=true|false` (Default: `true`)
+#### `Autoplay=true|false` (Default: `true`)
 Whether or not the player should automatically start when the page loads
 
 #### `Volume=0-100` (Default: `50`)
