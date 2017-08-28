@@ -9,3 +9,14 @@ A request externally must **always** have an API key. API keys are not issued to
 
 #### `StationName=name`
 This is the name of the station, as seen on Radionomy e.g. `justchilldnb` from `www.radionomy.com/en/radio/justchilldnb/`.
+
+## API Responses
+All of the **Data API** responses are in `JSON`. Please see the responses below.
+
+#### Responses
+To be added
+
+#### Sample Response
+```
+To be added.
+```
