@@ -9,6 +9,9 @@ The player currently supports 2 types, a full sized player and a minified player
 * `0` - Full Player
 * `1` - Mini Player
 
+#### `Collapsible=true|false` (Default: `false`)
+Toggles whether or not the player is collapsible.
+
 #### `Theme=n` (Default: `0`)
 The player currently supports 1 theme.
 * `0` - [Clean](#)
