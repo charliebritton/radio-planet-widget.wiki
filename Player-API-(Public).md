@@ -4,6 +4,9 @@ The **Player API** is our public API where you can request a radio player for yo
 ## API Queries
 To request the API, simply use the endpoint `https://apis.radioplanet.co.uk/widget/player?param1&param2`.
 
+#### `Station=string` (Default: `none`)
+Put your station name as it appears on SHOUTcast e.g. `http://shoutcast.com/` `JustChillDnb`
+
 #### `Type=n` (Default: `0`)
 The player currently supports 2 types, a full sized player and a minified player.
 * `0` - Full Player
