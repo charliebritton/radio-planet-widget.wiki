@@ -50,20 +50,20 @@ To request additional social networks, please submit an issue.
 
 ## Status codes
 ####`100-199`: Internal Status
-    - `100`: Service okay.
-    - `101`: Service temporarily unavailable.
-    - `102`: Internal error. Please submit an issue.
+- `100`: Service okay.
+- `101`: Service temporarily unavailable.
+- `102`: Internal error. Please submit an issue.
 
 ####`200-299`: Parameters
-    - `200`: Parameters okay.
-    - `201`: Invalid station URL.
-    - `202`: Invalid player type.
-    - `203`: Invalid collapsible flag.
-    - `204`: Invalid theme specified.
-    - `205`: Invalid colour specified.
-    - `206`: Invalid autoplay setting.
-    - `207`: Invalid volume setting.
-    - `208`: Invalid social settings.
+- `200`: Parameters okay.
+- `201`: Invalid station URL.
+- `202`: Invalid player type.
+- `203`: Invalid collapsible flag.
+- `204`: Invalid theme specified.
+- `205`: Invalid colour specified.
+- `206`: Invalid autoplay setting.
+- `207`: Invalid volume setting.
+- `208`: Invalid social settings.
 
 ## Rate Limits
 To be added
