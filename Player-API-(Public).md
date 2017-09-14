@@ -52,7 +52,8 @@ To request additional social networks, please submit an issue.
 #### `100-199`: Internal Status
 - `100`: Service okay.
 - `101`: Service temporarily unavailable.
-- `102`: Internal error. Please submit an issue.
+- `102`: Bad user input.
+- `103`: Internal error. Please submit an issue.
 
 #### `200-299`: Parameters
 - `200`: Parameters okay.
