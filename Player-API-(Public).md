@@ -49,12 +49,12 @@ Full request example: `Facebook:ChillDnbRadio|Twitter:ChillDnbRadio|Tunein:Just-
 To request additional social networks, please submit an issue.
 
 ## Status codes
-####`100-199`: Internal Status
+#### `100-199`: Internal Status
 - `100`: Service okay.
 - `101`: Service temporarily unavailable.
 - `102`: Internal error. Please submit an issue.
 
-####`200-299`: Parameters
+#### `200-299`: Parameters
 - `200`: Parameters okay.
 - `201`: Invalid station URL.
 - `202`: Invalid player type.
