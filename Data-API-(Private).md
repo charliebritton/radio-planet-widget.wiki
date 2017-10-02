@@ -17,6 +17,42 @@ All of the **Data API** responses are in `JSON`. Please see the responses below.
 To be added
 
 #### Sample Response
-```
-To be added.
+```json
+{
+  "0": {
+    "name": "Mirrors",
+    "artist": ["Justin Timberlake", "https://www.last.fm/music/Justin+Timberlake"],
+    "image": "https://lastfm-img2.akamaized.net/i/u/300x300/bc1a2a13b9e04c9fa5af749a6dfecd56.png"
+  },
+  "1": {
+    "name": "Bean (To This World)",
+    "artist": ["Cabbage Boy", "https://www.last.fm/music/Cabbage+Boy"],
+    "image": "Unknown"
+  },
+  "2": {
+    "name": "Somebody",
+    "artist": ["Natalie La Rose", "https://www.last.fm/music/Natalie+La+Rose"],
+    "image": "https://lastfm-img2.akamaized.net/i/u/300x300/4ed157d345a20029d10678e5f31759e3.png"
+  },
+  "3": {
+    "name": "Uma Thurman",
+    "artist": ["Fall Out Boy", "https://www.last.fm/music/Fall+Out+Boy"],
+    "image": "https://lastfm-img2.akamaized.net/i/u/300x300/ca513e49724548f4c89aa97548a95d65.png"
+  },
+  "4": {
+    "name": "I Go Hard",
+    "artist": ["T.I. feat. Kat", "https://www.last.fm/music/T.I.+feat.+Kat"],
+    "image": "Unknown"
+  },
+  "5": {
+    "name": "Talking Body",
+    "artist": ["Tove Lo", "https://www.last.fm/music/Tove+Lo"],
+    "image": "https://lastfm-img2.akamaized.net/i/u/300x300/3c8d09f7b829451fc52e402795e9737c.png"
+  },
+  "6": {
+    "name": "f15",
+    "artist": ["100Hitradio", "https://www.last.fm/music/100Hitradio"],
+    "image": "Unknown"
+  }
+}
 ```
